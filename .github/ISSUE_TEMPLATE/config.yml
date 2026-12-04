@@ -1,0 +1,9 @@
+# Reports in this repository are filed by Showbug from the live demo, through its API, not through this form.
+blank_issues_enabled: false
+contact_links:
+  - name: Report a bug in a sample app (the live demo)
+    url: https://demo.showbugai.com
+    about: Open a sample app, click "Report a problem" and say what went wrong. Your report becomes an issue here.
+  - name: About Showbug
+    url: https://showbugai.com
+    about: What Showbug is, the docs, and how to add it to your own app.
